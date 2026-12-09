@@ -1,0 +1,6 @@
+{
+  "name": "Jato Mágico | Lava Car",
+  "description": "Brilho que seduz. Estética automotiva e lava-jato em Paraíso do Tocantins - TO. Agende sua lavagem técnica pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
